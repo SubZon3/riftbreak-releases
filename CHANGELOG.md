@@ -1,1 +1,2 @@
 - TETHERLINE: city arena, lean/vault, Phase 4 roles, Phase 5 destruction, Step 1 solid players (8589154)
+- Add launcher, addons and demo so the project opens on any machine (f364910)
