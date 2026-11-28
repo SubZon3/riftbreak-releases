@@ -3,3 +3,4 @@
 - Auto-build and publish: CI exports on every push, launcher points at public builds repo (4952d96)
 - Online play: join box accepts host:port (for playit.gg tunnels), add dedicated server start script (4111be1)
 - Dedicated Linux servers (x86_64 + arm64) in releases, Oracle Cloud one-command setup with auto-update (d435541)
+- Server setup: root-owned updater and release files, server writes only /var/lib/riftbreak (72212d0)
