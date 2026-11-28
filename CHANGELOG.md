@@ -6,3 +6,4 @@
 - Server setup: root-owned updater and release files, server writes only /var/lib/riftbreak (72212d0)
 - Main menu: PLAYING ONLINE help panel, Join box remembers the last server address (6faecf2)
 - Launcher updates itself: CI publishes each launcher build to the 'launcher' prerelease, launchers swap in newer versions on start (c8700e1)
+- Epic Online Services P2P (invite-code hosting, packet splitting, ping) + Step 1 fix: moving players can no longer pass through each other (7db22e7)
