@@ -9,3 +9,4 @@
 - Epic Online Services P2P (invite-code hosting, packet splitting, ping) + Step 1 fix: moving players can no longer pass through each other (7db22e7)
 - CI: refuse to ship EOS credentials containing anything but game-client keys (4d7c8c2)
 - First-person arms and reloads: skinned arms with authored reload clips, magazine carried by the hand, empty reloads (fe41603)
+- Epic online verified end to end: fix SDK init and script name clash, emulate unreliable-ordered over EOS, clean exit (2833fcd)
