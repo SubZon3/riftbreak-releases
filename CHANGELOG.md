@@ -10,3 +10,4 @@
 - CI: refuse to ship EOS credentials containing anything but game-client keys (4d7c8c2)
 - First-person arms and reloads: skinned arms with authored reload clips, magazine carried by the hand, empty reloads (fe41603)
 - Epic online verified end to end: fix SDK init and script name clash, emulate unreliable-ordered over EOS, clean exit (2833fcd)
+- Arms fixes from play-test: visible tan gloves, hand actually holds the magazine, shoulders out of view (3b2c6aa)
