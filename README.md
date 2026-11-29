@@ -11,7 +11,16 @@ Manual install: download `riftbreak-windows.zip` from the latest release, unzip,
 Commits here mirror the game's development commits (messages only), so the launcher's "Latest commits" tab
 shows what changed.
 
-## Playing online with friends
+## Playing online with friends (easiest: Epic online, no setup)
+
+1. **Host:** start RIFTBREAK, wait for "Epic online: ready" under the host buttons (a few seconds), set Bots and
+   press **HOST ONLINE (EPIC)**. Your 32-character **invite code** is copied to the clipboard. Paste it to your
+   friends. It stays the same on your PC. In a match, hold TAB to see it, or press F8 to copy it again.
+2. **Friends:** paste the invite code into the box above **JOIN SERVER** and press it.
+
+No Epic account and no router or port setup is needed. The connection runs through Epic's free relays.
+
+## Playing online with an address (playit.gg / LAN), the alternative
 
 One player **hosts** the match on their own PC and everyone else **joins** that host. It's free, and nobody
 needs to change router settings. The host uses [playit.gg](https://playit.gg), a free tunnel that gives their
