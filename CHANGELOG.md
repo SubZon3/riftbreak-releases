@@ -13,3 +13,4 @@
 - Arms fixes from play-test: visible tan gloves, hand actually holds the magazine, shoulders out of view (3b2c6aa)
 - Lobby waiting room with shooting range (host starts from Esc) + Epic server browser; Step 1 accepted (6219fbd)
 - Esc menu with tabs (Game / Server browser / Controls / Graphics / Audio); key rebinding, invert Y, fullscreen, V-Sync; Settings on the main menu (b401cc8)
+- Diagonal team bases: IRONCLAD NW vs PHANTOM SE, then SW vs NE after the 6:00 relocation (f76f62c)
