@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.24",
+  "date": "2026-12-01T10:30:24+00:00",
+  "commit": "726f274",
+  "notes": [
+   "Fix server browser compile error (type of own)"
+  ]
+ },
+ {
   "version": "v0.6.22",
   "date": "2026-12-01T10:26:07+00:00",
   "commit": "f1ce1a1",
