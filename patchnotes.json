@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.26",
+  "date": "2026-12-01T10:44:20+00:00",
+  "commit": "1f9302f",
+  "notes": [
+   "CI: keep the previous game build one more cycle"
+  ]
+ },
+ {
   "version": "v0.6.25",
   "date": "2026-12-01T10:36:52+00:00",
   "commit": "bb70c8c",
