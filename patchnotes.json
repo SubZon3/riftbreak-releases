@@ -1,0 +1,10 @@
+[
+ {
+  "version": "v0.6.20",
+  "date": "2026-12-01T09:23:03+00:00",
+  "commit": "eccb642",
+  "notes": [
+   "Release page shows only the launcher; menus fit the screen; weapon racks in the range; no z-fighting at doors"
+  ]
+ }
+]
