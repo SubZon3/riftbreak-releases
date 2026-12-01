@@ -1,5 +1,14 @@
 [
  {
+  "version": "v0.6.28",
+  "date": "2026-12-01T11:44:10+00:00",
+  "commit": "8e655b8",
+  "notes": [
+   "Third-person animation set: walk, run, backpedal, strafes, sprint, crouch directions, jump/fall, reload",
+   "Fix flickering band at roof level and unfinished interior stairs"
+  ]
+ },
+ {
   "version": "v0.6.27",
   "date": "2026-12-01T11:05:13+00:00",
   "commit": "aa77ad5",
