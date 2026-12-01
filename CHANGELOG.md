@@ -25,3 +25,4 @@
 - Fix server browser compile error (type of own) (726f274)
 - Launcher: dark custom title bar, RIFTBREAK icon; game exe icon; zero-gap game publishing (bb70c8c)
 - CI: keep the previous game build one more cycle (1f9302f)
+- New main menu: profile, practice / host / browser panels, server passwords (aa77ad5)
