@@ -6,5 +6,173 @@
   "notes": [
    "Release page shows only the launcher; menus fit the screen; weapon racks in the range; no z-fighting at doors"
   ]
+ },
+ {
+  "version": "v0.6.19",
+  "date": "2026-12-01T08:36:46Z",
+  "commit": "fff9ca9",
+  "notes": [
+   "Add-on pass 1: Sky3D sky and sun, ambientCG gun textures, footsteps with occlusion, steadier shadows"
+  ]
+ },
+ {
+  "version": "v0.6.18",
+  "date": "2026-12-01T07:33:59Z",
+  "commit": "b8c0cbb",
+  "notes": [
+   "Third-person soldiers carry the gun they actually hold; smaller bolt-pull hand; bot weapon mix"
+  ]
+ },
+ {
+  "version": "v0.6.17",
+  "date": "2026-12-01T07:08:08Z",
+  "commit": "2caf525",
+  "notes": [
+   "Shotgun + sniper, cleaner window vaults, fair bot navmesh, see-through SMG sight"
+  ]
+ },
+ {
+  "version": "v0.6.16",
+  "date": "2026-11-30T07:10:29Z",
+  "commit": "cdab4e8",
+  "notes": [
+   "Launcher: live \"online now\" count and server list (Epic lobbies), alongside updates and patch notes"
+  ]
+ },
+ {
+  "version": "v0.6.15",
+  "date": "2026-11-30T06:53:57Z",
+  "commit": "751dd72",
+  "notes": [
+   "Procedural maps: a new random, point-symmetric arena every game; CORE at the true centre; waiting room off-map; 5 s start countdown"
+  ]
+ },
+ {
+  "version": "v0.6.14",
+  "date": "2026-11-30T06:15:51Z",
+  "commit": "f76f62c",
+  "notes": [
+   "Diagonal team bases: IRONCLAD NW vs PHANTOM SE, then SW vs NE after the 6:00 relocation"
+  ]
+ },
+ {
+  "version": "v0.6.13",
+  "date": "2026-11-29T05:49:14Z",
+  "commit": "b401cc8",
+  "notes": [
+   "Esc menu with tabs (Game / Server browser / Controls / Graphics / Audio); key rebinding, invert Y, fullscreen, V-Sync; Settings on the main menu"
+  ]
+ },
+ {
+  "version": "v0.6.12",
+  "date": "2026-11-29T05:36:27Z",
+  "commit": "6219fbd",
+  "notes": [
+   "Lobby waiting room with shooting range (host starts from Esc) + Epic server browser; Step 1 accepted"
+  ]
+ },
+ {
+  "version": "v0.6.11",
+  "date": "2026-11-29T05:07:51Z",
+  "commit": "3b2c6aa",
+  "notes": [
+   "Arms fixes from play-test: visible tan gloves, hand actually holds the magazine, shoulders out of view"
+  ]
+ },
+ {
+  "version": "v0.6.10",
+  "date": "2026-11-29T04:39:36Z",
+  "commit": "2833fcd",
+  "notes": [
+   "Epic online verified end to end: fix SDK init and script name clash, emulate unreliable-ordered over EOS, clean exit"
+  ]
+ },
+ {
+  "version": "v0.6.9",
+  "date": "2026-11-28T07:53:56Z",
+  "commit": "fe41603",
+  "notes": [
+   "First-person arms and reloads: skinned arms with authored reload clips, magazine carried by the hand, empty reloads"
+  ]
+ },
+ {
+  "version": "v0.6.8",
+  "date": "2026-11-28T07:17:20Z",
+  "commit": "4d7c8c2",
+  "notes": [
+   "CI: refuse to ship EOS credentials containing anything but game-client keys"
+  ]
+ },
+ {
+  "version": "v0.6.7",
+  "date": "2026-11-28T07:11:38Z",
+  "commit": "7db22e7",
+  "notes": [
+   "Epic Online Services P2P (invite-code hosting, packet splitting, ping) + Step 1 fix: moving players can no longer pass through each other"
+  ]
+ },
+ {
+  "version": "v0.6.6",
+  "date": "2026-11-28T05:34:43Z",
+  "commit": "c8700e1",
+  "notes": [
+   "Launcher updates itself: CI publishes each launcher build to the 'launcher' prerelease, launchers swap in newer versions on start"
+  ]
+ },
+ {
+  "version": "v0.6.5",
+  "date": "2026-11-28T03:58:34Z",
+  "commit": "6faecf2",
+  "notes": [
+   "Main menu: PLAYING ONLINE help panel, Join box remembers the last server address"
+  ]
+ },
+ {
+  "version": "v0.6.4",
+  "date": "2026-11-28T00:35:19Z",
+  "commit": "72212d0",
+  "notes": [
+   "Server setup: root-owned updater and release files, server writes only /var/lib/riftbreak"
+  ]
+ },
+ {
+  "version": "v0.6.3",
+  "date": "2026-11-27T23:49:02Z",
+  "commit": "d435541",
+  "notes": [
+   "Dedicated Linux servers (x86_64 + arm64) in releases, Oracle Cloud one-command setup with auto-update"
+  ]
+ },
+ {
+  "version": "v0.6.2",
+  "date": "2026-11-27T23:42:38Z",
+  "commit": "4111be1",
+  "notes": [
+   "Online play: join box accepts host:port (for playit.gg tunnels), add dedicated server start script"
+  ]
+ },
+ {
+  "version": "v0.6.1",
+  "date": "2026-11-27T20:49:14Z",
+  "commit": "4952d96",
+  "notes": [
+   "Auto-build and publish: CI exports on every push, launcher points at public builds repo"
+  ]
+ },
+ {
+  "version": "v0.6.0",
+  "date": "2026-11-27T20:23:05Z",
+  "commit": null,
+  "notes": [
+   "**TETHERLINE**: 5v5 conduit warfare in the industrial city arena (IRONCLAD vs PHANTOM)",
+   "**Roles**: Breacher (Relay Spike + Breach Charge), Anchor (Aegis Shield + Reinforce), Recon (Sensor Beacon)",
+   "**Destructible environment**: blow open light walls, damage and reinforce cover and relay guards",
+   "**Movement**: vaulting, lean / side-peek, sliding",
+   "**Solid players**: no more walking through team-mates or enemies; spawn pile-ups separate automatically; bots step around players",
+   "One player picks **HOST LISTEN SERVER** in the main menu; the others enter the host's address and connect",
+   "The host needs UDP port **27015** reachable (port forwarding or a tunnel)",
+   "Occasional short hitch when a breach charge detonates",
+   "Bot ability use is still light"
+  ]
  }
 ]
