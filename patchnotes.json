@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.21",
+  "date": "2026-12-01T09:45:00+00:00",
+  "commit": "3348d87",
+  "notes": [
+   "Project settings: only the game's own autoloads; ignore GD-Sync keys"
+  ]
+ },
+ {
   "version": "v0.6.20",
   "date": "2026-12-01T09:23:03+00:00",
   "commit": "eccb642",
