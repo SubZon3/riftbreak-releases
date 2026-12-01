@@ -16,3 +16,4 @@
 - Diagonal team bases: IRONCLAD NW vs PHANTOM SE, then SW vs NE after the 6:00 relocation (f76f62c)
 - Procedural maps: a new random, point-symmetric arena every game; CORE at the true centre; waiting room off-map; 5 s start countdown (751dd72)
 - Launcher: live "online now" count and server list (Epic lobbies), alongside updates and patch notes (cdab4e8)
+- Shotgun + sniper, cleaner window vaults, fair bot navmesh, see-through SMG sight (2caf525)
