@@ -20,3 +20,4 @@
 - Third-person soldiers carry the gun they actually hold; smaller bolt-pull hand; bot weapon mix (b8c0cbb)
 - Add-on pass 1: Sky3D sky and sun, ambientCG gun textures, footsteps with occlusion, steadier shadows (fff9ca9)
 - Release page shows only the launcher; menus fit the screen; weapon racks in the range; no z-fighting at doors (eccb642)
+- Project settings: only the game's own autoloads; ignore GD-Sync keys (3348d87)
