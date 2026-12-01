@@ -27,3 +27,4 @@
 - CI: keep the previous game build one more cycle (1f9302f)
 - New main menu: profile, practice / host / browser panels, server passwords (aa77ad5)
 - Third-person animation set: walk, run, backpedal, strafes, sprint, crouch directions, jump/fall, reload (3753c15)
+- Fix flickering band at roof level and unfinished interior stairs (8e655b8)
