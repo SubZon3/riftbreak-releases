@@ -24,3 +24,4 @@
 - Bots: LimboAI combat tactics (cover, sniper overwatch, shotgun flank) + target memory (f1ce1a1)
 - Fix server browser compile error (type of own) (726f274)
 - Launcher: dark custom title bar, RIFTBREAK icon; game exe icon; zero-gap game publishing (bb70c8c)
+- CI: keep the previous game build one more cycle (1f9302f)
