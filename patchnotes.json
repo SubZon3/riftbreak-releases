@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.27",
+  "date": "2026-12-01T11:05:13+00:00",
+  "commit": "aa77ad5",
+  "notes": [
+   "New main menu: profile, practice / host / browser panels, server passwords"
+  ]
+ },
+ {
   "version": "v0.6.26",
   "date": "2026-12-01T10:44:20+00:00",
   "commit": "1f9302f",
