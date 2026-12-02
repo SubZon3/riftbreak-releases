@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.31",
+  "date": "2026-12-02T08:03:47+00:00",
+  "commit": "2c2beff",
+  "notes": [
+   "First-person body, new team soldiers, solid stair handrails"
+  ]
+ },
+ {
   "version": "v0.6.30",
   "date": "2026-12-02T07:51:53+00:00",
   "commit": "a6beb54",
