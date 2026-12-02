@@ -30,3 +30,4 @@
 - Fix flickering band at roof level and unfinished interior stairs (8e655b8)
 - Play-test fixes: unlit ceilings, relay labels, event feed; drop stale autoloads (3963943)
 - Stairs: solid steps (step boxes were built with a mirrored basis, so faces rendered inside-out and flights looked hollow) (a6beb54)
+- First-person body, new team soldiers, solid stair handrails (2c2beff)
