@@ -34,3 +34,4 @@
 - Vault / climb kinds: speed vault, climb-through, scramble, climb, slip (c53c94f)
 - First-person body: no legs over the screen when jumping / sliding; sprint pose (15c0716)
 - First-person body fades out near the camera (window climb-through no longer blacks out the screen) (ed193a1)
+- No ceiling lamps hanging in stair openings; real taskbar icon while the game runs (f323f3c)
