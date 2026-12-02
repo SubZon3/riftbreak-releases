@@ -32,3 +32,4 @@
 - Stairs: solid steps (step boxes were built with a mirrored basis, so faces rendered inside-out and flights looked hollow) (a6beb54)
 - First-person body, new team soldiers, solid stair handrails (2c2beff)
 - Vault / climb kinds: speed vault, climb-through, scramble, climb, slip (c53c94f)
+- First-person body: no legs over the screen when jumping / sliding; sprint pose (15c0716)
