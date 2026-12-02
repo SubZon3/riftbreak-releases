@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.30",
+  "date": "2026-12-02T07:51:53+00:00",
+  "commit": "a6beb54",
+  "notes": [
+   "Stairs: solid steps (step boxes were built with a mirrored basis, so faces rendered inside-out and flights looked hollow)"
+  ]
+ },
+ {
   "version": "v0.6.29",
   "date": "2026-12-02T07:47:30+00:00",
   "commit": "3963943",
