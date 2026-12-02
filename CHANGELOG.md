@@ -28,3 +28,4 @@
 - New main menu: profile, practice / host / browser panels, server passwords (aa77ad5)
 - Third-person animation set: walk, run, backpedal, strafes, sprint, crouch directions, jump/fall, reload (3753c15)
 - Fix flickering band at roof level and unfinished interior stairs (8e655b8)
+- Play-test fixes: unlit ceilings, relay labels, event feed; drop stale autoloads (3963943)
