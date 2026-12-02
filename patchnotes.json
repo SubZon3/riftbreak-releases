@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.32",
+  "date": "2026-12-02T08:30:10+00:00",
+  "commit": "c53c94f",
+  "notes": [
+   "Vault / climb kinds: speed vault, climb-through, scramble, climb, slip"
+  ]
+ },
+ {
   "version": "v0.6.31",
   "date": "2026-12-02T08:03:47+00:00",
   "commit": "2c2beff",
