@@ -1,5 +1,14 @@
 [
  {
+  "version": "v0.6.41",
+  "date": "2026-12-03T10:30:33+00:00",
+  "commit": "8164a2a",
+  "notes": [
+   "Death animations: Mixamo deaths picked by the killing shot's direction",
+   "Text chat (Enter, H hides), change team in the Esc menu, mouse-wheel weapon switch, double ammo"
+  ]
+ },
+ {
   "version": "v0.6.40",
   "date": "2026-12-03T10:11:06+00:00",
   "commit": "c4f3c6b",
