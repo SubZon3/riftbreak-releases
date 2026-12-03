@@ -39,3 +39,4 @@
 - Soldier fixes: head gear follows face shapes, wrap-around knee pads, menu idle, leg cycles, Discord presence (1a1db74)
 - Discord Rich Presence live (app 1577958582845182002) via a hidden PowerShell pipe helper (e7d4eed)
 - Mixamo rifle locomotion on the soldier (8-way walk / run / crouch, sprint, idle, jump) (648f1e4)
+- P9 pistol + B loadout menu, frag grenades, spawn protection, suicide, no stair windows (c4f3c6b)
