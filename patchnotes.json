@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.39",
+  "date": "2026-12-03T09:08:26+00:00",
+  "commit": "648f1e4",
+  "notes": [
+   "Mixamo rifle locomotion on the soldier (8-way walk / run / crouch, sprint, idle, jump)"
+  ]
+ },
+ {
   "version": "v0.6.38",
   "date": "2026-12-03T08:11:16+00:00",
   "commit": "e7d4eed",
