@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.44",
+  "date": "2026-12-03T11:11:55+00:00",
+  "commit": "55af30a",
+  "notes": [
+   "Grenade on G with a visible throw: pin pull, cook in hand, arm swing; cooking too long kills you"
+  ]
+ },
+ {
   "version": "v0.6.43",
   "date": "2026-12-03T10:56:16+00:00",
   "commit": "8bcd235",
