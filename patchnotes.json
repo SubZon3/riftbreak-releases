@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.40",
+  "date": "2026-12-03T10:11:06+00:00",
+  "commit": "c4f3c6b",
+  "notes": [
+   "P9 pistol + B loadout menu, frag grenades, spawn protection, suicide, no stair windows"
+  ]
+ },
+ {
   "version": "v0.6.39",
   "date": "2026-12-03T09:08:26+00:00",
   "commit": "648f1e4",
