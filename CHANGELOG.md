@@ -45,3 +45,4 @@
 - Turn-in-place, first-person strafe tilt and landing dip, bots throw grenades (88192cc)
 - Third-person pistol stance from the Mixamo pistol pack when the P9 is out (8bcd235)
 - Grenade on G with a visible throw: pin pull, cook in hand, arm swing; cooking too long kills you (55af30a)
+- Mixamo rifle reload and firing recoil on third-person soldiers (slim shooter pack) (187ea44)
