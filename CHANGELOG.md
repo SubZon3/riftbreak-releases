@@ -38,3 +38,4 @@
 - Customisable soldier, first-launch callsign, auto-balance, human-like bots (2de8541)
 - Soldier fixes: head gear follows face shapes, wrap-around knee pads, menu idle, leg cycles, Discord presence (1a1db74)
 - Discord Rich Presence live (app 1577958582845182002) via a hidden PowerShell pipe helper (e7d4eed)
+- Mixamo rifle locomotion on the soldier (8-way walk / run / crouch, sprint, idle, jump) (648f1e4)
