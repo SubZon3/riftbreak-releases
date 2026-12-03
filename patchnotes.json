@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.37",
+  "date": "2026-12-03T08:06:14+00:00",
+  "commit": "1a1db74",
+  "notes": [
+   "Soldier fixes: head gear follows face shapes, wrap-around knee pads, menu idle, leg cycles, Discord presence"
+  ]
+ },
+ {
   "version": "v0.6.36",
   "date": "2026-12-03T07:04:10+00:00",
   "commit": "2de8541",
