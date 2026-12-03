@@ -42,3 +42,4 @@
 - P9 pistol + B loadout menu, frag grenades, spawn protection, suicide, no stair windows (c4f3c6b)
 - Death animations: Mixamo deaths picked by the killing shot's direction (a044254)
 - Text chat (Enter, H hides), change team in the Esc menu, mouse-wheel weapon switch, double ammo (8164a2a)
+- Turn-in-place, first-person strafe tilt and landing dip, bots throw grenades (88192cc)
