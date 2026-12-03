@@ -43,3 +43,4 @@
 - Death animations: Mixamo deaths picked by the killing shot's direction (a044254)
 - Text chat (Enter, H hides), change team in the Esc menu, mouse-wheel weapon switch, double ammo (8164a2a)
 - Turn-in-place, first-person strafe tilt and landing dip, bots throw grenades (88192cc)
+- Third-person pistol stance from the Mixamo pistol pack when the P9 is out (8bcd235)
