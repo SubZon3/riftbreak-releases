@@ -47,3 +47,4 @@
 - Grenade on G with a visible throw: pin pull, cook in hand, arm swing; cooking too long kills you (55af30a)
 - Mixamo rifle reload and firing recoil on third-person soldiers (slim shooter pack) (187ea44)
 - Shoot under railings, bullet ricochets, new gun / footstep sounds, hearing through walls (1e33755)
+- Change primary weapon instantly while standing in your own spawn (4a5561e)
