@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.61",
+  "date": "2026-12-04T13:37:03+00:00",
+  "commit": "c5c4a6a",
+  "notes": [
+   "Vote-kick UI: Esc PLAYERS tab + HUD vote panel (F1/F2), chat commands removed"
+  ]
+ },
+ {
   "version": "v0.6.60",
   "date": "2026-12-04T12:57:41+00:00",
   "commit": "8ef5673",
@@ -471,22 +479,6 @@
   "commit": "4952d96",
   "notes": [
    "Auto-build and publish: CI exports on every push, launcher points at public builds repo"
-  ]
- },
- {
-  "version": "v0.6.0",
-  "date": "2026-11-27T20:23:05Z",
-  "commit": null,
-  "notes": [
-   "**TETHERLINE**: 5v5 conduit warfare in the industrial city arena (IRONCLAD vs PHANTOM)",
-   "**Roles**: Breacher (Relay Spike + Breach Charge), Anchor (Aegis Shield + Reinforce), Recon (Sensor Beacon)",
-   "**Destructible environment**: blow open light walls, damage and reinforce cover and relay guards",
-   "**Movement**: vaulting, lean / side-peek, sliding",
-   "**Solid players**: no more walking through team-mates or enemies; spawn pile-ups separate automatically; bots step around players",
-   "One player picks **HOST LISTEN SERVER** in the main menu; the others enter the host's address and connect",
-   "The host needs UDP port **27015** reachable (port forwarding or a tunnel)",
-   "Occasional short hitch when a breach charge detonates",
-   "Bot ability use is still light"
   ]
  }
 ]
