@@ -61,3 +61,4 @@
 - Kick and vote-kick chat commands with a session ban (09af6df)
 - Tone down the bright outdoors: darker yard/street ground (16a4456)
 - Music: menu theme loop + win/lose stingers on a new Music bus (8ef5673)
+- Vote-kick UI: Esc PLAYERS tab + HUD vote panel (F1/F2), chat commands removed (c5c4a6a)
