@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.53",
+  "date": "2026-12-04T11:52:46+00:00",
+  "commit": "c952a36",
+  "notes": [
+   "Bots hear footsteps; anti-wallhack: no collision for withheld respawns, no spawn leak"
+  ]
+ },
+ {
   "version": "v0.6.52",
   "date": "2026-12-04T11:18:07+00:00",
   "commit": "eece494",
