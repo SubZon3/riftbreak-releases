@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.55",
+  "date": "2026-12-04T12:06:23+00:00",
+  "commit": "f75ba72",
+  "notes": [
+   "Results screen at match end: winner, awards, your stats, countdown"
+  ]
+ },
+ {
   "version": "v0.6.54",
   "date": "2026-12-04T12:02:33+00:00",
   "commit": "7b908ea",
