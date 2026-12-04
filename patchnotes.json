@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.52",
+  "date": "2026-12-04T11:18:07+00:00",
+  "commit": "eece494",
+  "notes": [
+   "Two-client network test: spawn weapon swap reaches the other client"
+  ]
+ },
+ {
   "version": "v0.6.51",
   "date": "2026-12-04T11:11:24+00:00",
   "commit": "3cad01a",
