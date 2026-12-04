@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.50",
+  "date": "2026-12-04T10:46:45+00:00",
+  "commit": "6ba252e",
+  "notes": [
+   "Import files for the new cue sounds"
+  ]
+ },
+ {
   "version": "v0.6.49",
   "date": "2026-12-04T10:42:22+00:00",
   "commit": "a6aace1",
