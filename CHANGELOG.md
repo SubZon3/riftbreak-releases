@@ -60,3 +60,4 @@
 - Footsteps by surface: concrete, metal, dirt (58877a9)
 - Kick and vote-kick chat commands with a session ban (09af6df)
 - Tone down the bright outdoors: darker yard/street ground (16a4456)
+- Music: menu theme loop + win/lose stingers on a new Music bus (8ef5673)
