@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.58",
+  "date": "2026-12-04T12:33:31+00:00",
+  "commit": "09af6df",
+  "notes": [
+   "Kick and vote-kick chat commands with a session ban"
+  ]
+ },
+ {
   "version": "v0.6.57",
   "date": "2026-12-04T12:20:08+00:00",
   "commit": "58877a9",
