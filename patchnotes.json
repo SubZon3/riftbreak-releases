@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.56",
+  "date": "2026-12-04T12:10:15+00:00",
+  "commit": "7129524",
+  "notes": [
+   "Reload sound per gun (tactical / empty), others hear reloads close by"
+  ]
+ },
+ {
   "version": "v0.6.55",
   "date": "2026-12-04T12:06:23+00:00",
   "commit": "f75ba72",
