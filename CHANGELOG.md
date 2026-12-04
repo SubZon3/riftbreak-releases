@@ -49,3 +49,4 @@
 - Shoot under railings, bullet ricochets, new gun / footstep sounds, hearing through walls (1e33755)
 - Change primary weapon instantly while standing in your own spawn (4a5561e)
 - gp-test: capture the mouse before simulated grenade presses (69d819d)
+- Compass and relay markers, spectate while dead, assists, volume sliders, objective / ability sounds (a6aace1)
