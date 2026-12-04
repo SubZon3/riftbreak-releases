@@ -52,3 +52,4 @@
 - Compass and relay markers, spectate while dead, assists, volume sliders, objective / ability sounds (a6aace1)
 - Import files for the new cue sounds (6ba252e)
 - Anti-wallhack: send enemy positions only when the client could see or hear them (3cad01a)
+- Two-client network test: spawn weapon swap reaches the other client (eece494)
