@@ -56,3 +56,4 @@
 - Bots hear footsteps; anti-wallhack: no collision for withheld respawns, no spawn leak (c952a36)
 - Don't drop clients whose map build takes over 30 s (ENet timeout 90 s) (7b908ea)
 - Results screen at match end: winner, awards, your stats, countdown (f75ba72)
+- Reload sound per gun (tactical / empty), others hear reloads close by (7129524)
