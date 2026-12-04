@@ -58,3 +58,4 @@
 - Results screen at match end: winner, awards, your stats, countdown (f75ba72)
 - Reload sound per gun (tactical / empty), others hear reloads close by (7129524)
 - Footsteps by surface: concrete, metal, dirt (58877a9)
+- Kick and vote-kick chat commands with a session ban (09af6df)
