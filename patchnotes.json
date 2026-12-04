@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.54",
+  "date": "2026-12-04T12:02:33+00:00",
+  "commit": "7b908ea",
+  "notes": [
+   "Don't drop clients whose map build takes over 30 s (ENet timeout 90 s)"
+  ]
+ },
+ {
   "version": "v0.6.53",
   "date": "2026-12-04T11:52:46+00:00",
   "commit": "c952a36",
