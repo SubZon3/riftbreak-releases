@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.51",
+  "date": "2026-12-04T11:11:24+00:00",
+  "commit": "3cad01a",
+  "notes": [
+   "Anti-wallhack: send enemy positions only when the client could see or hear them"
+  ]
+ },
+ {
   "version": "v0.6.50",
   "date": "2026-12-04T10:46:45+00:00",
   "commit": "6ba252e",
