@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.47",
+  "date": "2026-12-04T08:57:45+00:00",
+  "commit": "4a5561e",
+  "notes": [
+   "Change primary weapon instantly while standing in your own spawn"
+  ]
+ },
+ {
   "version": "v0.6.46",
   "date": "2026-12-04T06:18:48+00:00",
   "commit": "1e33755",
