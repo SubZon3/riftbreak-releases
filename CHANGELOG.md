@@ -59,3 +59,4 @@
 - Reload sound per gun (tactical / empty), others hear reloads close by (7129524)
 - Footsteps by surface: concrete, metal, dirt (58877a9)
 - Kick and vote-kick chat commands with a session ban (09af6df)
+- Tone down the bright outdoors: darker yard/street ground (16a4456)
