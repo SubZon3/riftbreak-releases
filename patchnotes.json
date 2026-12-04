@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.49",
+  "date": "2026-12-04T10:42:22+00:00",
+  "commit": "a6aace1",
+  "notes": [
+   "Compass and relay markers, spectate while dead, assists, volume sliders, objective / ability sounds"
+  ]
+ },
+ {
   "version": "v0.6.48",
   "date": "2026-12-04T09:59:47+00:00",
   "commit": "69d819d",
