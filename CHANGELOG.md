@@ -57,3 +57,4 @@
 - Don't drop clients whose map build takes over 30 s (ENet timeout 90 s) (7b908ea)
 - Results screen at match end: winner, awards, your stats, countdown (f75ba72)
 - Reload sound per gun (tactical / empty), others hear reloads close by (7129524)
+- Footsteps by surface: concrete, metal, dirt (58877a9)
