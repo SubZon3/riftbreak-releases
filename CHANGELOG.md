@@ -54,3 +54,4 @@
 - Anti-wallhack: send enemy positions only when the client could see or hear them (3cad01a)
 - Two-client network test: spawn weapon swap reaches the other client (eece494)
 - Bots hear footsteps; anti-wallhack: no collision for withheld respawns, no spawn leak (c952a36)
+- Don't drop clients whose map build takes over 30 s (ENet timeout 90 s) (7b908ea)
