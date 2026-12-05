@@ -1,5 +1,14 @@
 [
  {
+  "version": "v0.6.64",
+  "date": "2026-12-05T09:26:11+00:00",
+  "commit": "20e8473",
+  "notes": [
+   "Phase 7 art: modelled cable stands, turned along the conduit",
+   "Phase 7 art: modelled breach panels (light walls)"
+  ]
+ },
+ {
   "version": "v0.6.63",
   "date": "2026-12-05T07:25:30+00:00",
   "commit": "f5d4972",
@@ -475,14 +484,6 @@
   "commit": "72212d0",
   "notes": [
    "Server setup: root-owned updater and release files, server writes only /var/lib/riftbreak"
-  ]
- },
- {
-  "version": "v0.6.3",
-  "date": "2026-11-27T23:49:02Z",
-  "commit": "d435541",
-  "notes": [
-   "Dedicated Linux servers (x86_64 + arm64) in releases, Oracle Cloud one-command setup with auto-update"
   ]
  }
 ]
