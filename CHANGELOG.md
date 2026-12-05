@@ -63,3 +63,4 @@
 - Music: menu theme loop + win/lose stingers on a new Music bus (8ef5673)
 - Vote-kick UI: Esc PLAYERS tab + HUD vote panel (F1/F2), chat commands removed (c5c4a6a)
 - Phase 6: dynamic arena events (surge, blackout, route fault, ion storm) (a5e8405)
+- Phase 7 art: modelled relay pylon and overload terminal (ee290a3)
