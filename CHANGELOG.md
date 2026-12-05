@@ -72,3 +72,4 @@
 - Phase 7 art: modelled breach panels (light walls) (20e8473)
 - Phase 7 art: broken-concrete rubble for destroyed / damaged pieces (254fc27)
 - Phase 7 art: modelled reinforced cover (4.0 x 0.4 x 1.1 walls, 1.3 m blocks) (cb1499a)
+- Comeback tuning (owner): longer, slower final approach and overload (abb195e)
