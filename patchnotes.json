@@ -1,5 +1,17 @@
 [
  {
+  "version": "v0.6.62",
+  "date": "2026-12-05T07:14:49+00:00",
+  "commit": "c7fb5f8",
+  "notes": [
+   "Phase 6: dynamic arena events (surge, blackout, route fault, ion storm)",
+   "Phase 7 art: modelled relay pylon and overload terminal",
+   "Phase 7 art: modelled relay guard (destructible, intact stage)",
+   "Phase 8 polish: arena event sounds and in-world feedback",
+   "Docs: Phase 7/8 progress, bot balance finding"
+  ]
+ },
+ {
   "version": "v0.6.61",
   "date": "2026-12-04T13:37:03+00:00",
   "commit": "c5c4a6a",
@@ -471,14 +483,6 @@
   "commit": "4111be1",
   "notes": [
    "Online play: join box accepts host:port (for playit.gg tunnels), add dedicated server start script"
-  ]
- },
- {
-  "version": "v0.6.1",
-  "date": "2026-11-27T20:49:14Z",
-  "commit": "4952d96",
-  "notes": [
-   "Auto-build and publish: CI exports on every push, launcher points at public builds repo"
   ]
  }
 ]
