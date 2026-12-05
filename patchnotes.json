@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.68",
+  "date": "2026-12-05T13:41:30+00:00",
+  "commit": "0fe7e14",
+  "notes": [
+   "Fix exit crash during navmesh bake; silence blend-point warnings; fewer nav errors"
+  ]
+ },
+ {
   "version": "v0.6.67",
   "date": "2026-12-05T12:24:01+00:00",
   "commit": "032d772",
@@ -478,14 +486,6 @@
   "commit": "4d7c8c2",
   "notes": [
    "CI: refuse to ship EOS credentials containing anything but game-client keys"
-  ]
- },
- {
-  "version": "v0.6.7",
-  "date": "2026-11-28T07:11:38Z",
-  "commit": "7db22e7",
-  "notes": [
-   "Epic Online Services P2P (invite-code hosting, packet splitting, ping) + Step 1 fix: moving players can no longer pass through each other"
   ]
  }
 ]
