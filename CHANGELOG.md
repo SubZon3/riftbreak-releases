@@ -65,3 +65,4 @@
 - Phase 6: dynamic arena events (surge, blackout, route fault, ion storm) (a5e8405)
 - Phase 7 art: modelled relay pylon and overload terminal (ee290a3)
 - Phase 7 art: modelled relay guard (destructible, intact stage) (0c37704)
+- Phase 8 polish: arena event sounds and in-world feedback (ee691d8)
