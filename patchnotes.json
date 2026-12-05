@@ -1,5 +1,15 @@
 [
  {
+  "version": "v0.6.65",
+  "date": "2026-12-05T11:17:14+00:00",
+  "commit": "abb195e",
+  "notes": [
+   "Phase 7 art: broken-concrete rubble for destroyed / damaged pieces",
+   "Phase 7 art: modelled reinforced cover (4.0 x 0.4 x 1.1 walls, 1.3 m blocks)",
+   "Comeback tuning (owner): longer, slower final approach and overload"
+  ]
+ },
+ {
   "version": "v0.6.64",
   "date": "2026-12-05T09:26:11+00:00",
   "commit": "20e8473",
@@ -476,14 +486,6 @@
   "commit": "6faecf2",
   "notes": [
    "Main menu: PLAYING ONLINE help panel, Join box remembers the last server address"
-  ]
- },
- {
-  "version": "v0.6.4",
-  "date": "2026-11-28T00:35:19Z",
-  "commit": "72212d0",
-  "notes": [
-   "Server setup: root-owned updater and release files, server writes only /var/lib/riftbreak"
   ]
  }
 ]
