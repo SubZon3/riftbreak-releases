@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.63",
+  "date": "2026-12-05T07:25:30+00:00",
+  "commit": "f5d4972",
+  "notes": [
+   "Fix dead bodies standing back up after the death clip"
+  ]
+ },
+ {
   "version": "v0.6.62",
   "date": "2026-12-05T07:14:49+00:00",
   "commit": "c7fb5f8",
@@ -475,14 +483,6 @@
   "commit": "d435541",
   "notes": [
    "Dedicated Linux servers (x86_64 + arm64) in releases, Oracle Cloud one-command setup with auto-update"
-  ]
- },
- {
-  "version": "v0.6.2",
-  "date": "2026-11-27T23:42:38Z",
-  "commit": "4111be1",
-  "notes": [
-   "Online play: join box accepts host:port (for playit.gg tunnels), add dedicated server start script"
   ]
  }
 ]
