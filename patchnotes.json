@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.67",
+  "date": "2026-12-05T12:24:01+00:00",
+  "commit": "032d772",
+  "notes": [
+   "Phase 7 architecture: downpipes and string courses; fix roof plant blocking a roof exit"
+  ]
+ },
+ {
   "version": "v0.6.66",
   "date": "2026-12-05T11:44:44+00:00",
   "commit": "6afa775",
@@ -478,14 +486,6 @@
   "commit": "7db22e7",
   "notes": [
    "Epic Online Services P2P (invite-code hosting, packet splitting, ping) + Step 1 fix: moving players can no longer pass through each other"
-  ]
- },
- {
-  "version": "v0.6.6",
-  "date": "2026-11-28T05:34:43Z",
-  "commit": "c8700e1",
-  "notes": [
-   "Launcher updates itself: CI publishes each launcher build to the 'launcher' prerelease, launchers swap in newer versions on start"
   ]
  }
 ]
