@@ -74,3 +74,4 @@
 - Phase 7 art: modelled reinforced cover (4.0 x 0.4 x 1.1 walls, 1.3 m blocks) (cb1499a)
 - Comeback tuning (owner): longer, slower final approach and overload (abb195e)
 - Phase 7 architecture: rooftop plant on every city roof (6afa775)
+- Phase 7 architecture: downpipes and string courses; fix roof plant blocking a roof exit (032d772)
