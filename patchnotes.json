@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.66",
+  "date": "2026-12-05T11:44:44+00:00",
+  "commit": "6afa775",
+  "notes": [
+   "Phase 7 architecture: rooftop plant on every city roof"
+  ]
+ },
+ {
   "version": "v0.6.65",
   "date": "2026-12-05T11:17:14+00:00",
   "commit": "abb195e",
@@ -478,14 +486,6 @@
   "commit": "c8700e1",
   "notes": [
    "Launcher updates itself: CI publishes each launcher build to the 'launcher' prerelease, launchers swap in newer versions on start"
-  ]
- },
- {
-  "version": "v0.6.5",
-  "date": "2026-11-28T03:58:34Z",
-  "commit": "6faecf2",
-  "notes": [
-   "Main menu: PLAYING ONLINE help panel, Join box remembers the last server address"
   ]
  }
 ]
