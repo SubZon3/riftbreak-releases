@@ -68,3 +68,4 @@
 - Phase 8 polish: arena event sounds and in-world feedback (ee691d8)
 - Docs: Phase 7/8 progress, bot balance finding (c7fb5f8)
 - Fix dead bodies standing back up after the death clip (f5d4972)
+- Phase 7 art: modelled cable stands, turned along the conduit (fb7c8b9)
