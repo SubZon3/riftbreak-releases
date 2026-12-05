@@ -70,3 +70,4 @@
 - Fix dead bodies standing back up after the death clip (f5d4972)
 - Phase 7 art: modelled cable stands, turned along the conduit (fb7c8b9)
 - Phase 7 art: modelled breach panels (light walls) (20e8473)
+- Phase 7 art: broken-concrete rubble for destroyed / damaged pieces (254fc27)
