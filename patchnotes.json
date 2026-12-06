@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.71",
+  "date": "2026-12-06T06:15:21+00:00",
+  "commit": "5303deb",
+  "notes": [
+   "Shootable window glass: bullet holes, then it blows out in thousands of pieces"
+  ]
+ },
+ {
   "version": "v0.6.70",
   "date": "2026-12-06T05:52:12+00:00",
   "commit": "5f1ccbc",
@@ -481,14 +489,6 @@
   "commit": "3b2c6aa",
   "notes": [
    "Arms fixes from play-test: visible tan gloves, hand actually holds the magazine, shoulders out of view"
-  ]
- },
- {
-  "version": "v0.6.10",
-  "date": "2026-11-29T04:39:36Z",
-  "commit": "2833fcd",
-  "notes": [
-   "Epic online verified end to end: fix SDK init and script name clash, emulate unreliable-ordered over EOS, clean exit"
   ]
  }
 ]
