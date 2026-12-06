@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.70",
+  "date": "2026-12-06T05:52:12+00:00",
+  "commit": "5f1ccbc",
+  "notes": [
+   "Doors that open and close, glazed and barred windows, furnished interiors"
+  ]
+ },
+ {
   "version": "v0.6.69",
   "date": "2026-12-06T04:26:47+00:00",
   "commit": "65b0e9f",
@@ -481,14 +489,6 @@
   "commit": "2833fcd",
   "notes": [
    "Epic online verified end to end: fix SDK init and script name clash, emulate unreliable-ordered over EOS, clean exit"
-  ]
- },
- {
-  "version": "v0.6.9",
-  "date": "2026-11-28T07:53:56Z",
-  "commit": "fe41603",
-  "notes": [
-   "First-person arms and reloads: skinned arms with authored reload clips, magazine carried by the hand, empty reloads"
   ]
  }
 ]
