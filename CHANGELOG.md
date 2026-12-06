@@ -76,3 +76,4 @@
 - Phase 7 architecture: rooftop plant on every city roof (6afa775)
 - Phase 7 architecture: downpipes and string courses; fix roof plant blocking a roof exit (032d772)
 - Fix exit crash during navmesh bake; silence blend-point warnings; fewer nav errors (0fe7e14)
+- Phase 7 architecture: modelled skyline silhouettes (5a5ac4e)
