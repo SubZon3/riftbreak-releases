@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.72",
+  "date": "2026-12-06T06:31:17+00:00",
+  "commit": "0619d98",
+  "notes": [
+   "Fix hosting: rename Mods to WeaponMods (it clashed with a class in the Epic addon, so Epic online failed to start)"
+  ]
+ },
+ {
   "version": "v0.6.71",
   "date": "2026-12-06T06:15:21+00:00",
   "commit": "5303deb",
@@ -481,14 +489,6 @@
   "commit": "6219fbd",
   "notes": [
    "Lobby waiting room with shooting range (host starts from Esc) + Epic server browser; Step 1 accepted"
-  ]
- },
- {
-  "version": "v0.6.11",
-  "date": "2026-11-29T05:07:51Z",
-  "commit": "3b2c6aa",
-  "notes": [
-   "Arms fixes from play-test: visible tan gloves, hand actually holds the magazine, shoulders out of view"
   ]
  }
 ]
