@@ -1,5 +1,16 @@
 [
  {
+  "version": "v0.6.69",
+  "date": "2026-12-06T04:26:47+00:00",
+  "commit": "65b0e9f",
+  "notes": [
+   "Phase 7 architecture: modelled skyline silhouettes",
+   "Third-person reload: off hand re-solved onto our rifle",
+   "Third-person P9 reload from a first-person clip",
+   "Weapons, mods, armour, scenery, old factory, wall-lowered gun"
+  ]
+ },
+ {
   "version": "v0.6.68",
   "date": "2026-12-05T13:41:30+00:00",
   "commit": "0fe7e14",
@@ -478,14 +489,6 @@
   "commit": "fe41603",
   "notes": [
    "First-person arms and reloads: skinned arms with authored reload clips, magazine carried by the hand, empty reloads"
-  ]
- },
- {
-  "version": "v0.6.8",
-  "date": "2026-11-28T07:17:20Z",
-  "commit": "4d7c8c2",
-  "notes": [
-   "CI: refuse to ship EOS credentials containing anything but game-client keys"
   ]
  }
 ]
