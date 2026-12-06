@@ -80,3 +80,4 @@
 - Third-person reload: off hand re-solved onto our rifle (fd4d2c9)
 - Third-person P9 reload from a first-person clip (d40fe68)
 - Weapons, mods, armour, scenery, old factory, wall-lowered gun (65b0e9f)
+- Doors that open and close, glazed and barred windows, furnished interiors (5f1ccbc)
