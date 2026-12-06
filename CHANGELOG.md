@@ -82,3 +82,4 @@
 - Weapons, mods, armour, scenery, old factory, wall-lowered gun (65b0e9f)
 - Doors that open and close, glazed and barred windows, furnished interiors (5f1ccbc)
 - Shootable window glass: bullet holes, then it blows out in thousands of pieces (5303deb)
+- Fix hosting: rename Mods to WeaponMods (it clashed with a class in the Epic addon, so Epic online failed to start) (0619d98)
