@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.75",
+  "date": "2026-12-06T08:33:53+00:00",
+  "commit": "578d64d",
+  "notes": [
+   "AR-15: red dot replaces the iron sight, muzzle brake seated on the barrel, ACOG sits on the rail and has a scope view with reticle; AK left hand holds under the handguard"
+  ]
+ },
+ {
   "version": "v0.6.74",
   "date": "2026-12-06T08:15:17+00:00",
   "commit": "0b49b03",
@@ -481,14 +489,6 @@
   "commit": "751dd72",
   "notes": [
    "Procedural maps: a new random, point-symmetric arena every game; CORE at the true centre; waiting room off-map; 5 s start countdown"
-  ]
- },
- {
-  "version": "v0.6.14",
-  "date": "2026-11-30T06:15:51Z",
-  "commit": "f76f62c",
-  "notes": [
-   "Diagonal team bases: IRONCLAD NW vs PHANTOM SE, then SW vs NE after the 6:00 relocation"
   ]
  }
 ]
