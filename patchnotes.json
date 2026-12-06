@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.73",
+  "date": "2026-12-06T08:03:03+00:00",
+  "commit": "31db726",
+  "notes": [
+   "AR-15, attachments for every gun, red dot + ACOG, scope zoom, saved mods"
+  ]
+ },
+ {
   "version": "v0.6.72",
   "date": "2026-12-06T06:31:17+00:00",
   "commit": "0619d98",
@@ -481,14 +489,6 @@
   "commit": "b401cc8",
   "notes": [
    "Esc menu with tabs (Game / Server browser / Controls / Graphics / Audio); key rebinding, invert Y, fullscreen, V-Sync; Settings on the main menu"
-  ]
- },
- {
-  "version": "v0.6.12",
-  "date": "2026-11-29T05:36:27Z",
-  "commit": "6219fbd",
-  "notes": [
-   "Lobby waiting room with shooting range (host starts from Esc) + Epic server browser; Step 1 accepted"
   ]
  }
 ]
