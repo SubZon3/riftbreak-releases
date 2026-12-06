@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.77",
+  "date": "2026-12-06T09:23:26+00:00",
+  "commit": "7953206",
+  "notes": [
+   "Mods test no longer depends on the saved profile (attachments are saved per account now)"
+  ]
+ },
+ {
   "version": "v0.6.76",
   "date": "2026-12-06T09:11:49+00:00",
   "commit": "aaf4b42",
@@ -481,14 +489,6 @@
   "commit": "2caf525",
   "notes": [
    "Shotgun + sniper, cleaner window vaults, fair bot navmesh, see-through SMG sight"
-  ]
- },
- {
-  "version": "v0.6.16",
-  "date": "2026-11-30T07:10:29Z",
-  "commit": "cdab4e8",
-  "notes": [
-   "Launcher: live \"online now\" count and server list (Epic lobbies), alongside updates and patch notes"
   ]
  }
 ]
