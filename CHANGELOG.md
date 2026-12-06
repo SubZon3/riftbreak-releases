@@ -84,3 +84,4 @@
 - Shootable window glass: bullet holes, then it blows out in thousands of pieces (5303deb)
 - Fix hosting: rename Mods to WeaponMods (it clashed with a class in the Epic addon, so Epic online failed to start) (0619d98)
 - AR-15, attachments for every gun, red dot + ACOG, scope zoom, saved mods (31db726)
+- Sniper: no more idle wobble (its 0.3 s idle looped like a shake), red dot now shows its dot (0b49b03)
