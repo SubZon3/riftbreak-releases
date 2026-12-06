@@ -83,3 +83,4 @@
 - Doors that open and close, glazed and barred windows, furnished interiors (5f1ccbc)
 - Shootable window glass: bullet holes, then it blows out in thousands of pieces (5303deb)
 - Fix hosting: rename Mods to WeaponMods (it clashed with a class in the Epic addon, so Epic online failed to start) (0619d98)
+- AR-15, attachments for every gun, red dot + ACOG, scope zoom, saved mods (31db726)
