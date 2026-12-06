@@ -87,3 +87,4 @@
 - Sniper: no more idle wobble (its 0.3 s idle looped like a shake), red dot now shows its dot (0b49b03)
 - AR-15: red dot replaces the iron sight, muzzle brake seated on the barrel, ACOG sits on the rail and has a scope view with reticle; AK left hand holds under the handguard (578d64d)
 - AR-15: red dot replaces the iron sight, muzzle brake seated on the barrel, ACOG sits on the rail and has a scope view with reticle; AK left hand holds under the handguard (aaf4b42)
+- Mods test no longer depends on the saved profile (attachments are saved per account now) (7953206)
