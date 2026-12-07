@@ -1,5 +1,14 @@
 [
  {
+  "version": "v0.6.79",
+  "date": "2026-12-07T08:43:41+00:00",
+  "commit": "a9024b1",
+  "notes": [
+   "Godot AI editor plugin 4.5.1; ignore local add-ons and source models",
+   "Smoother fights and half the graphics memory"
+  ]
+ },
+ {
   "version": "v0.6.78",
   "date": "2026-12-07T07:16:35+00:00",
   "commit": "7ba52ef",
@@ -481,14 +490,6 @@
   "commit": "fff9ca9",
   "notes": [
    "Add-on pass 1: Sky3D sky and sun, ambientCG gun textures, footsteps with occlusion, steadier shadows"
-  ]
- },
- {
-  "version": "v0.6.18",
-  "date": "2026-12-01T07:33:59Z",
-  "commit": "b8c0cbb",
-  "notes": [
-   "Third-person soldiers carry the gun they actually hold; smaller bolt-pull hand; bot weapon mix"
   ]
  }
 ]
