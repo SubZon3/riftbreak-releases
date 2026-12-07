@@ -90,3 +90,4 @@
 - Mods test no longer depends on the saved profile (attachments are saved per account now) (7953206)
 - Automated tests no longer overwrite saved settings; test suite fixes (7ba52ef)
 - Godot AI editor plugin 4.5.1; ignore local add-ons and source models (bf2e0d9)
+- Smoother fights and half the graphics memory (a9024b1)
