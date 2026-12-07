@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.78",
+  "date": "2026-12-07T07:16:35+00:00",
+  "commit": "7ba52ef",
+  "notes": [
+   "Automated tests no longer overwrite saved settings; test suite fixes"
+  ]
+ },
+ {
   "version": "v0.6.77",
   "date": "2026-12-06T09:23:26+00:00",
   "commit": "7953206",
@@ -481,14 +489,6 @@
   "commit": "b8c0cbb",
   "notes": [
    "Third-person soldiers carry the gun they actually hold; smaller bolt-pull hand; bot weapon mix"
-  ]
- },
- {
-  "version": "v0.6.17",
-  "date": "2026-12-01T07:08:08Z",
-  "commit": "2caf525",
-  "notes": [
-   "Shotgun + sniper, cleaner window vaults, fair bot navmesh, see-through SMG sight"
   ]
  }
 ]
