@@ -91,3 +91,4 @@
 - Automated tests no longer overwrite saved settings; test suite fixes (7ba52ef)
 - Godot AI editor plugin 4.5.1; ignore local add-ons and source models (bf2e0d9)
 - Smoother fights and half the graphics memory (a9024b1)
+- Picture-in-picture scopes, sights seated on the guns, better weapon hold - ACOG, M24 and LX-3 scopes zoom inside the lens: you keep seeing the gun and the world around it - EOTECH has see-through glass with a ring and dot - ACOG chevron is the right way up: the tip is the aim point - M4: the red dot and ACOG sit on the rail and replace the iron sights - AK-47, RG-12 and Boomstick sights sit on the gun instead of floating above it - ACOG no longer mounted sideways - AR-15 is bigger and fits the hands - AK-47: the left hand grips the handguard (e4fb5ae)
