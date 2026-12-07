@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.83",
+  "date": "2026-12-07T11:57:43+00:00",
+  "commit": "fa5655b",
+  "notes": [
+   "Real gunfire audio: burst recordings for AK-47 and VX-9, mid-distance takes for far shots, 3D voices, indoor reverb"
+  ]
+ },
+ {
   "version": "v0.6.82",
   "date": "2026-12-07T11:16:10+00:00",
   "commit": "4f04549",
@@ -482,14 +490,6 @@
   "commit": "726f274",
   "notes": [
    "Fix server browser compile error (type of own)"
-  ]
- },
- {
-  "version": "v0.6.22",
-  "date": "2026-12-01T10:26:07+00:00",
-  "commit": "f1ce1a1",
-  "notes": [
-   "Bots: LimboAI combat tactics (cover, sniper overwatch, shotgun flank) + target memory"
   ]
  }
 ]
