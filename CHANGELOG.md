@@ -93,3 +93,4 @@
 - Smoother fights and half the graphics memory (a9024b1)
 - Picture-in-picture scopes, sights seated on the guns, better weapon hold - ACOG, M24 and LX-3 scopes zoom inside the lens: you keep seeing the gun and the world around it - EOTECH has see-through glass with a ring and dot - ACOG chevron is the right way up: the tip is the aim point - M4: the red dot and ACOG sit on the rail and replace the iron sights - AK-47, RG-12 and Boomstick sights sit on the gun instead of floating above it - ACOG no longer mounted sideways - AR-15 is bigger and fits the hands - AK-47: the left hand grips the handguard (e4fb5ae)
 - Attachments stay on the gun, LX-3 is its own rifle again, new gun and suppressor sounds (94ad0eb)
+- New bullet impact sounds: concrete hits instead of the ricochet whistle (4f04549)
