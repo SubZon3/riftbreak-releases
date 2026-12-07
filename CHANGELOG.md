@@ -88,3 +88,4 @@
 - AR-15: red dot replaces the iron sight, muzzle brake seated on the barrel, ACOG sits on the rail and has a scope view with reticle; AK left hand holds under the handguard (578d64d)
 - AR-15: red dot replaces the iron sight, muzzle brake seated on the barrel, ACOG sits on the rail and has a scope view with reticle; AK left hand holds under the handguard (aaf4b42)
 - Mods test no longer depends on the saved profile (attachments are saved per account now) (7953206)
+- Automated tests no longer overwrite saved settings; test suite fixes (7ba52ef)
