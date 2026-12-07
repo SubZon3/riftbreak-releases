@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.82",
+  "date": "2026-12-07T11:16:10+00:00",
+  "commit": "4f04549",
+  "notes": [
+   "New bullet impact sounds: concrete hits instead of the ricochet whistle"
+  ]
+ },
+ {
   "version": "v0.6.81",
   "date": "2026-12-07T10:35:24+00:00",
   "commit": "94ad0eb",
@@ -482,14 +490,6 @@
   "commit": "f1ce1a1",
   "notes": [
    "Bots: LimboAI combat tactics (cover, sniper overwatch, shotgun flank) + target memory"
-  ]
- },
- {
-  "version": "v0.6.21",
-  "date": "2026-12-01T09:45:00+00:00",
-  "commit": "3348d87",
-  "notes": [
-   "Project settings: only the game's own autoloads; ignore GD-Sync keys"
   ]
  }
 ]
