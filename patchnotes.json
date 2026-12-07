@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.80",
+  "date": "2026-12-07T09:57:41+00:00",
+  "commit": "e4fb5ae",
+  "notes": [
+   "Picture-in-picture scopes, sights seated on the guns, better weapon hold - ACOG, M24 and LX-3 scopes zoom inside the lens: you keep seeing the gun and the world around it - EOTECH has see-through glass with a ring and dot - ACOG chevron is the right way up: the tip is the aim point - M4: the red dot and ACOG sit on the rail and replace the iron sights - AK-47, RG-12 and Boomstick sights sit on the gun instead of floating above it - ACOG no longer mounted sideways - AR-15 is bigger and fits the hands - AK-47: the left hand grips the handguard"
+  ]
+ },
+ {
   "version": "v0.6.79",
   "date": "2026-12-07T08:43:41+00:00",
   "commit": "a9024b1",
@@ -482,14 +490,6 @@
   "commit": "eccb642",
   "notes": [
    "Release page shows only the launcher; menus fit the screen; weapon racks in the range; no z-fighting at doors"
-  ]
- },
- {
-  "version": "v0.6.19",
-  "date": "2026-12-01T08:36:46Z",
-  "commit": "fff9ca9",
-  "notes": [
-   "Add-on pass 1: Sky3D sky and sun, ambientCG gun textures, footsteps with occlusion, steadier shadows"
   ]
  }
 ]
