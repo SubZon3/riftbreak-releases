@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.81",
+  "date": "2026-12-07T10:35:24+00:00",
+  "commit": "94ad0eb",
+  "notes": [
+   "Attachments stay on the gun, LX-3 is its own rifle again, new gun and suppressor sounds"
+  ]
+ },
+ {
   "version": "v0.6.80",
   "date": "2026-12-07T09:57:41+00:00",
   "commit": "e4fb5ae",
@@ -482,14 +490,6 @@
   "commit": "3348d87",
   "notes": [
    "Project settings: only the game's own autoloads; ignore GD-Sync keys"
-  ]
- },
- {
-  "version": "v0.6.20",
-  "date": "2026-12-01T09:23:03+00:00",
-  "commit": "eccb642",
-  "notes": [
-   "Release page shows only the launcher; menus fit the screen; weapon racks in the range; no z-fighting at doors"
   ]
  }
 ]
