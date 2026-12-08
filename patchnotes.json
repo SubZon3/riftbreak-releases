@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.85",
+  "date": "2026-12-08T08:30:32+00:00",
+  "commit": "fe2e633",
+  "notes": [
+   "Smooth weapon sway, AK-47 held properly, new jump, landing and vault sounds"
+  ]
+ },
+ {
   "version": "v0.6.84",
   "date": "2026-12-08T07:36:49+00:00",
   "commit": "764ffce",
@@ -482,14 +490,6 @@
   "commit": "1f9302f",
   "notes": [
    "CI: keep the previous game build one more cycle"
-  ]
- },
- {
-  "version": "v0.6.25",
-  "date": "2026-12-01T10:36:52+00:00",
-  "commit": "bb70c8c",
-  "notes": [
-   "Launcher: dark custom title bar, RIFTBREAK icon; game exe icon; zero-gap game publishing"
   ]
  }
 ]
