@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.84",
+  "date": "2026-12-08T07:36:49+00:00",
+  "commit": "764ffce",
+  "notes": [
+   "Gun audio test: correct run command (no gameplay changes)"
+  ]
+ },
+ {
   "version": "v0.6.83",
   "date": "2026-12-07T11:57:43+00:00",
   "commit": "fa5655b",
@@ -482,14 +490,6 @@
   "commit": "bb70c8c",
   "notes": [
    "Launcher: dark custom title bar, RIFTBREAK icon; game exe icon; zero-gap game publishing"
-  ]
- },
- {
-  "version": "v0.6.24",
-  "date": "2026-12-01T10:30:24+00:00",
-  "commit": "726f274",
-  "notes": [
-   "Fix server browser compile error (type of own)"
   ]
  }
 ]
