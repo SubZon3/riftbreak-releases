@@ -96,3 +96,4 @@
 - New bullet impact sounds: concrete hits instead of the ricochet whistle (4f04549)
 - Real gunfire audio: burst recordings for AK-47 and VX-9, mid-distance takes for far shots, 3D voices, indoor reverb (fa5655b)
 - Gun audio test: correct run command (no gameplay changes) (764ffce)
+- Smooth weapon sway, AK-47 held properly, new jump, landing and vault sounds (fe2e633)
