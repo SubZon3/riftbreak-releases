@@ -95,3 +95,4 @@
 - Attachments stay on the gun, LX-3 is its own rifle again, new gun and suppressor sounds (94ad0eb)
 - New bullet impact sounds: concrete hits instead of the ricochet whistle (4f04549)
 - Real gunfire audio: burst recordings for AK-47 and VX-9, mid-distance takes for far shots, 3D voices, indoor reverb (fa5655b)
+- Gun audio test: correct run command (no gameplay changes) (764ffce)
