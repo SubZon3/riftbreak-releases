@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.87",
+  "date": "2026-12-08T12:03:55+00:00",
+  "commit": "070197c",
+  "notes": [
+   "Fixes: no more hollow sleeves in the attachments menu, window vault camera, cut-off menu and HUD text"
+  ]
+ },
+ {
   "version": "v0.6.86",
   "date": "2026-12-08T10:59:56+00:00",
   "commit": "6ea38a5",
@@ -482,14 +490,6 @@
   "notes": [
    "Third-person animation set: walk, run, backpedal, strafes, sprint, crouch directions, jump/fall, reload",
    "Fix flickering band at roof level and unfinished interior stairs"
-  ]
- },
- {
-  "version": "v0.6.27",
-  "date": "2026-12-01T11:05:13+00:00",
-  "commit": "aa77ad5",
-  "notes": [
-   "New main menu: profile, practice / host / browser panels, server passwords"
   ]
  }
 ]
