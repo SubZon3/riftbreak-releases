@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.88",
+  "date": "2026-12-09T06:02:33+00:00",
+  "commit": "b61a9c1",
+  "notes": [
+   "Relay markers at the screen edge stack instead of overlapping, and their names stay on screen"
+  ]
+ },
+ {
   "version": "v0.6.87",
   "date": "2026-12-08T12:03:55+00:00",
   "commit": "070197c",
@@ -481,15 +489,6 @@
   "commit": "3963943",
   "notes": [
    "Play-test fixes: unlit ceilings, relay labels, event feed; drop stale autoloads"
-  ]
- },
- {
-  "version": "v0.6.28",
-  "date": "2026-12-01T11:44:10+00:00",
-  "commit": "8e655b8",
-  "notes": [
-   "Third-person animation set: walk, run, backpedal, strafes, sprint, crouch directions, jump/fall, reload",
-   "Fix flickering band at roof level and unfinished interior stairs"
   ]
  }
 ]
