@@ -102,3 +102,4 @@
 - Relay markers at the screen edge stack instead of overlapping, and their names stay on screen (b61a9c1)
 - Protocol 23: pacing retune, gameplay tuning, fair and fully reachable bot navmesh (70ea6c4)
 - Windows you have to break, F melee, P9 reload 2.1 / 2.3 s (protocol 24) (d74d5be)
+- Fists on key 1, quiet punches, bruised knuckles, ricochet zing (protocol 25) (036b51f)
