@@ -100,3 +100,4 @@
 - New realistic soldiers with body sliders, low-poly guns removed (6ea38a5)
 - Fixes: no more hollow sleeves in the attachments menu, window vault camera, cut-off menu and HUD text (070197c)
 - Relay markers at the screen edge stack instead of overlapping, and their names stay on screen (b61a9c1)
+- Protocol 23: pacing retune, gameplay tuning, fair and fully reachable bot navmesh (70ea6c4)
