@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.94",
+  "date": "2026-12-10T11:12:33+00:00",
+  "commit": "899b029",
+  "notes": [
+   "Realistic window glass: new crack and shatter takes"
+  ]
+ },
+ {
   "version": "v0.6.93",
   "date": "2026-12-10T11:02:41+00:00",
   "commit": "e2cdc94",
@@ -481,14 +489,6 @@
   "commit": "f323f3c",
   "notes": [
    "No ceiling lamps hanging in stair openings; real taskbar icon while the game runs"
-  ]
- },
- {
-  "version": "v0.6.34",
-  "date": "2026-12-02T11:03:37+00:00",
-  "commit": "ed193a1",
-  "notes": [
-   "First-person body fades out near the camera (window climb-through no longer blacks out the screen)"
   ]
  }
 ]
