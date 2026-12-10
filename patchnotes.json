@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.96",
+  "date": "2026-12-10T12:04:37+00:00",
+  "commit": "8cbe499",
+  "notes": [
+   "P9 legs: the pistol pack's own walk, run and strafe clips"
+  ]
+ },
+ {
   "version": "v0.6.95",
   "date": "2026-12-10T11:52:33+00:00",
   "commit": "5c19971",
@@ -481,14 +489,6 @@
   "commit": "1a1db74",
   "notes": [
    "Soldier fixes: head gear follows face shapes, wrap-around knee pads, menu idle, leg cycles, Discord presence"
-  ]
- },
- {
-  "version": "v0.6.36",
-  "date": "2026-12-03T07:04:10+00:00",
-  "commit": "2de8541",
-  "notes": [
-   "Customisable soldier, first-launch callsign, auto-balance, human-like bots"
   ]
  }
 ]
