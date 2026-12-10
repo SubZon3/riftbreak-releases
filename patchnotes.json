@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.97",
+  "date": "2026-12-10T12:27:09+00:00",
+  "commit": "5195128",
+  "notes": [
+   "Real fists, bullet impacts that sound like bullets, a heavy punch grunt"
+  ]
+ },
+ {
   "version": "v0.6.96",
   "date": "2026-12-10T12:04:37+00:00",
   "commit": "8cbe499",
@@ -481,14 +489,6 @@
   "commit": "e7d4eed",
   "notes": [
    "Discord Rich Presence live (app 1577958582845182002) via a hidden PowerShell pipe helper"
-  ]
- },
- {
-  "version": "v0.6.37",
-  "date": "2026-12-03T08:06:14+00:00",
-  "commit": "1a1db74",
-  "notes": [
-   "Soldier fixes: head gear follows face shapes, wrap-around knee pads, menu idle, leg cycles, Discord presence"
   ]
  }
 ]
