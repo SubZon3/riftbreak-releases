@@ -104,3 +104,4 @@
 - Windows you have to break, F melee, P9 reload 2.1 / 2.3 s (protocol 24) (d74d5be)
 - Fists on key 1, quiet punches, bruised knuckles, ricochet zing (protocol 25) (036b51f)
 - Fists: natural boxing guard, a real mirrored left arm (a799889)
+- Fists low in the bottom corners, scoped aim holds still while firing (e2cdc94)
