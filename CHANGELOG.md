@@ -110,3 +110,4 @@
 - P9 legs: the pistol pack's own walk, run and strafe clips (8cbe499)
 - Real fists, bullet impacts that sound like bullets, a heavy punch grunt (5195128)
 - Emote wheel: hold J, point, click (8d83746)
+- See-through scopes at the hip (362dbb9)
