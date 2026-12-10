@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.89",
+  "date": "2026-12-10T06:24:51+00:00",
+  "commit": "70ea6c4",
+  "notes": [
+   "Protocol 23: pacing retune, gameplay tuning, fair and fully reachable bot navmesh"
+  ]
+ },
+ {
   "version": "v0.6.88",
   "date": "2026-12-09T06:02:33+00:00",
   "commit": "b61a9c1",
@@ -481,14 +489,6 @@
   "commit": "a6beb54",
   "notes": [
    "Stairs: solid steps (step boxes were built with a mirrored basis, so faces rendered inside-out and flights looked hollow)"
-  ]
- },
- {
-  "version": "v0.6.29",
-  "date": "2026-12-02T07:47:30+00:00",
-  "commit": "3963943",
-  "notes": [
-   "Play-test fixes: unlit ceilings, relay labels, event feed; drop stale autoloads"
   ]
  }
 ]
