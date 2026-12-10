@@ -106,3 +106,4 @@
 - Fists: natural boxing guard, a real mirrored left arm (a799889)
 - Fists low in the bottom corners, scoped aim holds still while firing (e2cdc94)
 - Realistic window glass: new crack and shatter takes (899b029)
+- Boxing on fists, hard landings, lobby emotes, steadier reload (protocol 26) (5c19971)
