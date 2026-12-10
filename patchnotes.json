@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.93",
+  "date": "2026-12-10T11:02:41+00:00",
+  "commit": "e2cdc94",
+  "notes": [
+   "Fists low in the bottom corners, scoped aim holds still while firing"
+  ]
+ },
+ {
   "version": "v0.6.92",
   "date": "2026-12-10T10:37:25+00:00",
   "commit": "a799889",
@@ -481,14 +489,6 @@
   "commit": "ed193a1",
   "notes": [
    "First-person body fades out near the camera (window climb-through no longer blacks out the screen)"
-  ]
- },
- {
-  "version": "v0.6.33",
-  "date": "2026-12-02T09:26:25+00:00",
-  "commit": "15c0716",
-  "notes": [
-   "First-person body: no legs over the screen when jumping / sliding; sprint pose"
   ]
  }
 ]
