@@ -109,3 +109,4 @@
 - Boxing on fists, hard landings, lobby emotes, steadier reload (protocol 26) (5c19971)
 - P9 legs: the pistol pack's own walk, run and strafe clips (8cbe499)
 - Real fists, bullet impacts that sound like bullets, a heavy punch grunt (5195128)
+- Emote wheel: hold J, point, click (8d83746)
