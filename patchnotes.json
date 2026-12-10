@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.92",
+  "date": "2026-12-10T10:37:25+00:00",
+  "commit": "a799889",
+  "notes": [
+   "Fists: natural boxing guard, a real mirrored left arm"
+  ]
+ },
+ {
   "version": "v0.6.91",
   "date": "2026-12-10T08:28:36+00:00",
   "commit": "036b51f",
@@ -481,14 +489,6 @@
   "commit": "15c0716",
   "notes": [
    "First-person body: no legs over the screen when jumping / sliding; sprint pose"
-  ]
- },
- {
-  "version": "v0.6.32",
-  "date": "2026-12-02T08:30:10+00:00",
-  "commit": "c53c94f",
-  "notes": [
-   "Vault / climb kinds: speed vault, climb-through, scramble, climb, slip"
   ]
  }
 ]
