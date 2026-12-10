@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.90",
+  "date": "2026-12-10T07:48:52+00:00",
+  "commit": "d74d5be",
+  "notes": [
+   "Windows you have to break, F melee, P9 reload 2.1 / 2.3 s (protocol 24)"
+  ]
+ },
+ {
   "version": "v0.6.89",
   "date": "2026-12-10T06:24:51+00:00",
   "commit": "70ea6c4",
@@ -481,14 +489,6 @@
   "commit": "2c2beff",
   "notes": [
    "First-person body, new team soldiers, solid stair handrails"
-  ]
- },
- {
-  "version": "v0.6.30",
-  "date": "2026-12-02T07:51:53+00:00",
-  "commit": "a6beb54",
-  "notes": [
-   "Stairs: solid steps (step boxes were built with a mirrored basis, so faces rendered inside-out and flights looked hollow)"
   ]
  }
 ]
