@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.99",
+  "date": "2026-12-10T12:36:49+00:00",
+  "commit": "362dbb9",
+  "notes": [
+   "See-through scopes at the hip"
+  ]
+ },
+ {
   "version": "v0.6.98",
   "date": "2026-12-10T12:32:17+00:00",
   "commit": "8d83746",
@@ -481,14 +489,6 @@
   "commit": "c4f3c6b",
   "notes": [
    "P9 pistol + B loadout menu, frag grenades, spawn protection, suicide, no stair windows"
-  ]
- },
- {
-  "version": "v0.6.39",
-  "date": "2026-12-03T09:08:26+00:00",
-  "commit": "648f1e4",
-  "notes": [
-   "Mixamo rifle locomotion on the soldier (8-way walk / run / crouch, sprint, idle, jump)"
   ]
  }
 ]
