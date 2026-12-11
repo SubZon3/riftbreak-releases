@@ -115,3 +115,4 @@
 - Slide animation and sound, lasers, a held grenade (protocol 28) (22c5a1c)
 - Laser tightens hip fire only while it is on, crosshair follows (4910478)
 - Slow-walk, toggle crouch, deep stealth, arm fatigue, real reload sounds (protocol 29) (b604c03)
+- Scope sway eases when breath runs out, real side steps, turning on the spot (7b0f78a)
