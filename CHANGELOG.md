@@ -117,3 +117,4 @@
 - Slow-walk, toggle crouch, deep stealth, arm fatigue, real reload sounds (protocol 29) (b604c03)
 - Scope sway eases when breath runs out, real side steps, turning on the spot (7b0f78a)
 - The game now also comes as a Linux build (d818d39)
+- Side steps to the left cross in front of you, hands rock with them, no more open waist (888e091)
