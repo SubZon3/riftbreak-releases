@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.101",
+  "date": "2026-12-11T05:48:59+00:00",
+  "commit": "22c5a1c",
+  "notes": [
+   "Slide animation and sound, lasers, a held grenade (protocol 28)"
+  ]
+ },
+ {
   "version": "v0.6.100",
   "date": "2026-12-11T03:29:51+00:00",
   "commit": "689e867",
@@ -480,15 +488,6 @@
   "commit": "88192cc",
   "notes": [
    "Turn-in-place, first-person strafe tilt and landing dip, bots throw grenades"
-  ]
- },
- {
-  "version": "v0.6.41",
-  "date": "2026-12-03T10:30:33+00:00",
-  "commit": "8164a2a",
-  "notes": [
-   "Death animations: Mixamo deaths picked by the killing shot's direction",
-   "Text chat (Enter, H hides), change team in the Esc menu, mouse-wheel weapon switch, double ammo"
   ]
  }
 ]
