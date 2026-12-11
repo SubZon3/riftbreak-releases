@@ -111,3 +111,4 @@
 - Real fists, bullet impacts that sound like bullets, a heavy punch grunt (5195128)
 - Emote wheel: hold J, point, click (8d83746)
 - See-through scopes at the hip (362dbb9)
+- New bare arms, grenades lock the gun, old factory removed (protocol 27) (689e867)
