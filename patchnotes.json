@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.102",
+  "date": "2026-12-11T06:13:50+00:00",
+  "commit": "4910478",
+  "notes": [
+   "Laser tightens hip fire only while it is on, crosshair follows"
+  ]
+ },
+ {
   "version": "v0.6.101",
   "date": "2026-12-11T05:48:59+00:00",
   "commit": "22c5a1c",
@@ -480,14 +488,6 @@
   "commit": "8bcd235",
   "notes": [
    "Third-person pistol stance from the Mixamo pistol pack when the P9 is out"
-  ]
- },
- {
-  "version": "v0.6.42",
-  "date": "2026-12-03T10:45:43+00:00",
-  "commit": "88192cc",
-  "notes": [
-   "Turn-in-place, first-person strafe tilt and landing dip, bots throw grenades"
   ]
  }
 ]
