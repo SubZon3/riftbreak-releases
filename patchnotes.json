@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.103",
+  "date": "2026-12-11T08:03:18+00:00",
+  "commit": "b604c03",
+  "notes": [
+   "Slow-walk, toggle crouch, deep stealth, arm fatigue, real reload sounds (protocol 29)"
+  ]
+ },
+ {
   "version": "v0.6.102",
   "date": "2026-12-11T06:13:50+00:00",
   "commit": "4910478",
@@ -480,14 +488,6 @@
   "commit": "55af30a",
   "notes": [
    "Grenade on G with a visible throw: pin pull, cook in hand, arm swing; cooking too long kills you"
-  ]
- },
- {
-  "version": "v0.6.43",
-  "date": "2026-12-03T10:56:16+00:00",
-  "commit": "8bcd235",
-  "notes": [
-   "Third-person pistol stance from the Mixamo pistol pack when the P9 is out"
   ]
  }
 ]
