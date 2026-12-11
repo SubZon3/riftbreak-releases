@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.105",
+  "date": "2026-12-11T10:14:48+00:00",
+  "commit": "d818d39",
+  "notes": [
+   "The game now also comes as a Linux build"
+  ]
+ },
+ {
   "version": "v0.6.104",
   "date": "2026-12-11T09:47:42+00:00",
   "commit": "7b0f78a",
@@ -480,14 +488,6 @@
   "commit": "1e33755",
   "notes": [
    "Shoot under railings, bullet ricochets, new gun / footstep sounds, hearing through walls"
-  ]
- },
- {
-  "version": "v0.6.45",
-  "date": "2026-12-03T11:18:18+00:00",
-  "commit": "187ea44",
-  "notes": [
-   "Mixamo rifle reload and firing recoil on third-person soldiers (slim shooter pack)"
   ]
  }
 ]
