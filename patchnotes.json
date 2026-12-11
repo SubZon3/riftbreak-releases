@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.106",
+  "date": "2026-12-11T11:55:56+00:00",
+  "commit": "888e091",
+  "notes": [
+   "Side steps to the left cross in front of you, hands rock with them, no more open waist"
+  ]
+ },
+ {
   "version": "v0.6.105",
   "date": "2026-12-11T10:14:48+00:00",
   "commit": "d818d39",
@@ -480,14 +488,6 @@
   "commit": "4a5561e",
   "notes": [
    "Change primary weapon instantly while standing in your own spawn"
-  ]
- },
- {
-  "version": "v0.6.46",
-  "date": "2026-12-04T06:18:48+00:00",
-  "commit": "1e33755",
-  "notes": [
-   "Shoot under railings, bullet ricochets, new gun / footstep sounds, hearing through walls"
   ]
  }
 ]
