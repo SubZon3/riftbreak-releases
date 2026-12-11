@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.100",
+  "date": "2026-12-11T03:29:51+00:00",
+  "commit": "689e867",
+  "notes": [
+   "New bare arms, grenades lock the gun, old factory removed (protocol 27)"
+  ]
+ },
+ {
   "version": "v0.6.99",
   "date": "2026-12-10T12:36:49+00:00",
   "commit": "362dbb9",
@@ -481,14 +489,6 @@
   "notes": [
    "Death animations: Mixamo deaths picked by the killing shot's direction",
    "Text chat (Enter, H hides), change team in the Esc menu, mouse-wheel weapon switch, double ammo"
-  ]
- },
- {
-  "version": "v0.6.40",
-  "date": "2026-12-03T10:11:06+00:00",
-  "commit": "c4f3c6b",
-  "notes": [
-   "P9 pistol + B loadout menu, frag grenades, spawn protection, suicide, no stair windows"
   ]
  }
 ]
