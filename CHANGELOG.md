@@ -113,3 +113,4 @@
 - See-through scopes at the hip (362dbb9)
 - New bare arms, grenades lock the gun, old factory removed (protocol 27) (689e867)
 - Slide animation and sound, lasers, a held grenade (protocol 28) (22c5a1c)
+- Laser tightens hip fire only while it is on, crosshair follows (4910478)
