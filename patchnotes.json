@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.108",
+  "date": "2026-12-11T14:22:49+00:00",
+  "commit": "c842bfb",
+  "notes": [
+   "Falls hurt: damage past 4 m, deadly from 12 m, with a heavy landing"
+  ]
+ },
+ {
   "version": "v0.6.107",
   "date": "2026-12-11T13:19:30+00:00",
   "commit": "87c1f5a",
@@ -480,14 +488,6 @@
   "commit": "a6aace1",
   "notes": [
    "Compass and relay markers, spectate while dead, assists, volume sliders, objective / ability sounds"
-  ]
- },
- {
-  "version": "v0.6.48",
-  "date": "2026-12-04T09:59:47+00:00",
-  "commit": "69d819d",
-  "notes": [
-   "gp-test: capture the mouse before simulated grenade presses"
   ]
  }
 ]
