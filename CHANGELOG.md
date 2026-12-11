@@ -119,3 +119,4 @@
 - The game now also comes as a Linux build (d818d39)
 - Side steps to the left cross in front of you, hands rock with them, no more open waist (888e091)
 - Joined players' legs move on the host's screen, matching gloves on every gun, slides sound like the floor (87c1f5a)
+- Falls hurt: damage past 4 m, deadly from 12 m, with a heavy landing (c842bfb)
