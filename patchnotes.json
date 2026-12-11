@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.107",
+  "date": "2026-12-11T13:19:30+00:00",
+  "commit": "87c1f5a",
+  "notes": [
+   "Joined players' legs move on the host's screen, matching gloves on every gun, slides sound like the floor"
+  ]
+ },
+ {
   "version": "v0.6.106",
   "date": "2026-12-11T11:55:56+00:00",
   "commit": "888e091",
@@ -480,14 +488,6 @@
   "commit": "69d819d",
   "notes": [
    "gp-test: capture the mouse before simulated grenade presses"
-  ]
- },
- {
-  "version": "v0.6.47",
-  "date": "2026-12-04T08:57:45+00:00",
-  "commit": "4a5561e",
-  "notes": [
-   "Change primary weapon instantly while standing in your own spawn"
   ]
  }
 ]
