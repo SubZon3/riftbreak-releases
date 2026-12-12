@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.111",
+  "date": "2026-12-12T05:39:05+00:00",
+  "commit": "dd1a116",
+  "notes": [
+   "Rolls are free off a two-storey roof, higher drops still hurt your legs"
+  ]
+ },
+ {
   "version": "v0.6.110",
   "date": "2026-12-12T03:41:45+00:00",
   "commit": "774fbb8",
@@ -480,14 +488,6 @@
   "commit": "eece494",
   "notes": [
    "Two-client network test: spawn weapon swap reaches the other client"
-  ]
- },
- {
-  "version": "v0.6.51",
-  "date": "2026-12-04T11:11:24+00:00",
-  "commit": "3cad01a",
-  "notes": [
-   "Anti-wallhack: send enemy positions only when the client could see or hear them"
   ]
  }
 ]
