@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.110",
+  "date": "2026-12-12T03:41:45+00:00",
+  "commit": "774fbb8",
+  "notes": [
+   "Your own body joins up when you look down, rolls from up to 8 m cost nothing"
+  ]
+ },
+ {
   "version": "v0.6.109",
   "date": "2026-12-12T02:59:20+00:00",
   "commit": "b9a0617",
@@ -480,14 +488,6 @@
   "commit": "3cad01a",
   "notes": [
    "Anti-wallhack: send enemy positions only when the client could see or hear them"
-  ]
- },
- {
-  "version": "v0.6.50",
-  "date": "2026-12-04T10:46:45+00:00",
-  "commit": "6ba252e",
-  "notes": [
-   "Import files for the new cue sounds"
   ]
  }
 ]
