@@ -123,3 +123,4 @@
 - Roll out of a big drop with Space, falling feels like falling (protocol 30) (b9a0617)
 - Your own body joins up when you look down, rolls from up to 8 m cost nothing (774fbb8)
 - Rolls are free off a two-storey roof, higher drops still hurt your legs (dd1a116)
+- Sprint footsteps back to their old pace (~3.5 a second, not 5) (fed725f)
