@@ -122,3 +122,4 @@
 - Falls hurt: damage past 4 m, deadly from 12 m, with a heavy landing (c842bfb)
 - Roll out of a big drop with Space, falling feels like falling (protocol 30) (b9a0617)
 - Your own body joins up when you look down, rolls from up to 8 m cost nothing (774fbb8)
+- Rolls are free off a two-storey roof, higher drops still hurt your legs (dd1a116)
