@@ -1,5 +1,13 @@
 [
  {
+  "version": "v0.6.112",
+  "date": "2026-12-12T12:24:37+00:00",
+  "commit": "fed725f",
+  "notes": [
+   "Sprint footsteps back to their old pace (~3.5 a second, not 5)"
+  ]
+ },
+ {
   "version": "v0.6.111",
   "date": "2026-12-12T05:39:05+00:00",
   "commit": "dd1a116",
@@ -480,14 +488,6 @@
   "commit": "c952a36",
   "notes": [
    "Bots hear footsteps; anti-wallhack: no collision for withheld respawns, no spawn leak"
-  ]
- },
- {
-  "version": "v0.6.52",
-  "date": "2026-12-04T11:18:07+00:00",
-  "commit": "eece494",
-  "notes": [
-   "Two-client network test: spawn weapon swap reaches the other client"
   ]
  }
 ]
